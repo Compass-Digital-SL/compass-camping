@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WILDROAM — Gear, Campsites &amp; Outdoor Guides | Find Your Wild</title>
+<meta name="description" content="WILDROAM is a concept outdoor adventure company: explore camping gear, discover campsites and request a guide — then plan the whole expedition in one place. A Compass Digital portfolio concept.">
+<meta name="theme-color" content="#17221D">
+<meta property="og:title" content="WILDROAM — Find Your Wild">
+<meta property="og:description" content="Discover wild places, gear up for the journey and find the people who know the trail. A Compass Digital portfolio concept.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&family=Red+Hat+Mono:wght@400;500;600&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/hero-1600.webp" imagesrcset="assets/img/hero-800.webp 800w, assets/img/hero-1600.webp 1600w" imagesizes="(max-width: 860px) 100vw, 64vw" fetchpriority="high">
+<link rel="stylesheet" href="style.css?v=8">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="hdr" id="hdr">
+  <div class="hdr__in">
+    <a class="brand" href="#top" aria-label="WILDROAM — back to top">
+      <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 33 L20 7 L35 33 Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><path d="M15.5 33 L20 25 L24.5 33 Z" fill="var(--ember)"/><circle cx="20" cy="7" r="2.2" fill="var(--ember)"/></svg>
+      <span class="brand__word">WILDROAM</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <ul class="nav__list">
+        <li><a href="#discover" data-nav="discover">Discover</a></li>
+        <li><a href="#shop" data-nav="shop">Gear Shop</a></li>
+        <li><a href="#campsites" data-nav="campsites">Campsites</a></li>
+        <li><a href="#guides" data-nav="guides">Find a Guide</a></li>
+        <li><a href="#journal" data-nav="journal">Field Journal</a></li>
+        <li><a href="#about" data-nav="about">About</a></li>
+      </ul>
+      <span class="nav__ink" aria-hidden="true"></span>
+    </nav>
+    <div class="hdr__tools">
+      <button class="iconbtn" type="button" data-open-search aria-label="Search gear, campsites, guides and articles">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      </button>
+      <button class="iconbtn bagbtn" type="button" data-open-cart aria-label="Open gear bag, 0 items">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <span class="bagbtn__n" data-cart-count hidden>0</span>
+      </button>
+      <a class="btn btn--ember btn--sm hdr__cta" href="#plan">Plan Your Trip</a>
+      <button class="iconbtn menubtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile navigation -->
+<div class="mnav" id="mnav" hidden>
+  <div class="mnav__topo" aria-hidden="true"></div>
+  <nav aria-label="Mobile">
+    <ol class="mnav__list">
+      <li><a href="#discover"><span>01</span>Discover</a></li>
+      <li><a href="#shop"><span>02</span>Gear Shop</a></li>
+      <li><a href="#campsites"><span>03</span>Campsites</a></li>
+      <li><a href="#guides"><span>04</span>Find a Guide</a></li>
+      <li><a href="#plan"><span>05</span>Plan Your Trip</a></li>
+      <li><a href="#journal"><span>06</span>Field Journal</a></li>
+      <li><a href="#about"><span>07</span>About</a></li>
+    </ol>
+  </nav>
+  <p class="mnav__foot mono">WILDROAM · A Compass Digital concept · Find Your Wild</p>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <figure class="hero__img">
+    <img src="assets/img/hero-1600.webp" srcset="assets/img/hero-800.webp 800w, assets/img/hero-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 64vw" width="1600" height="1067" alt="View from inside an open tent across a green mountain valley at golden hour" fetchpriority="high">
+  </figure>
+  <svg class="hero__topo topo" viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="currentColor" stroke-width="1">
+      <path d="M-40 620 C 80 560 160 640 270 590 S 470 470 560 520 S 760 640 860 560"/>
+      <path d="M-40 580 C 90 520 170 600 280 550 S 470 430 570 480 S 760 600 860 520"/>
+      <path d="M-40 540 C 100 480 180 560 290 510 S 480 390 580 440 S 760 560 860 480"/>
+      <path d="M-40 500 C 110 440 200 520 300 470 S 490 350 590 400 S 760 520 860 440"/>
+      <path d="M-40 455 C 120 400 210 470 310 425 S 500 305 600 355 S 760 470 860 395"/>
+      <path d="M60 330 C 140 260 260 280 300 330 S 260 430 180 420 S 20 400 60 330 Z"/>
+      <path d="M100 335 C 160 290 240 300 262 335 S 230 395 175 390 S 70 380 100 335 Z"/>
+      <path d="M140 338 C 175 315 215 320 228 340 S 205 368 175 366 S 120 360 140 338 Z"/>
+      <path d="M-40 250 C 120 200 240 150 380 190 S 640 120 860 170"/>
+      <path d="M-40 205 C 130 160 250 110 390 150 S 650 80 860 125"/>
+      <path d="M-40 160 C 140 120 260 70 400 110 S 660 40 860 80"/>
+    </g>
+  </svg>
+  <div class="hero__copy">
+    <p class="stamp"><span>Field Issue Nº 01</span><span>The Outdoor Supply &amp; Adventure Co.</span></p>
+    <h1 class="hero__title" id="hero-title">
+      <span class="ln"><span>Out There</span></span>
+      <span class="ln"><span>Is Where</span></span>
+      <span class="ln ln--serif"><span>It Begins.</span></span>
+    </h1>
+    <p class="hero__lede">Everything for the journey — outdoor essentials, remarkable campsites and experienced guides.</p>
+    <div class="hero__ctas">
+      <a class="btn btn--ember" href="#campsites">Explore Adventures <i aria-hidden="true">→</i></a>
+      <a class="btn btn--ghost-light" href="#shop">Shop Camping Gear</a>
+    </div>
+  </div>
+  <p class="hero__coords mono" aria-hidden="true"><span>Bearing 042° NE</span><span>Sheet 01 / 08</span><span>Find Your Wild</span></p>
+  <nav class="trailheads" aria-label="Start with a service">
+    <p class="trailheads__label mono">Choose a trailhead</p>
+    <a href="#shop" class="th"><span class="th__n mono">01</span><span class="th__t">Gear Shop<small>Outfit the journey</small></span><i aria-hidden="true">→</i></a>
+    <a href="#campsites" class="th"><span class="th__n mono">02</span><span class="th__t">Campsites<small>Find the place</small></span><i aria-hidden="true">→</i></a>
+    <a href="#guides" class="th"><span class="th__n mono">03</span><span class="th__t">Find a Guide<small>Meet the people</small></span><i aria-hidden="true">→</i></a>
+  </nav>
+  <a class="scrollcue mono" href="#discover"><span>Scroll</span><i aria-hidden="true"></i></a>
+</section>
+
+<!-- ============ DISCOVER / ROUTE ============ -->
+<section class="route" id="discover" aria-labelledby="route-title">
+  <div class="wrap">
+    <header class="sechead sechead--center reveal">
+      <p class="kicker mono"><b class="blaze"></b>§ 00 — The Route</p>
+      <h2 class="sechead__title" id="route-title">Three Services.<br>One Expedition.</h2>
+      <p class="sechead__dek serif">Find the place. Bring the right gear. Meet the people who know the way — then pull it all together on a single plan.</p>
+    </header>
+    <div class="route__map">
+      <svg class="route__line" viewBox="0 0 1200 140" preserveAspectRatio="none" aria-hidden="true"><path class="draw" d="M20 90 C 180 20 300 130 420 70 S 650 10 780 80 S 1020 130 1180 50" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round"/></svg>
+      <ol class="route__stops">
+        <li class="stop reveal"><a href="#campsites"><span class="stop__pin mono">A</span><b>Discover a campsite</b><span>Eight sample destinations — ridge, tarn, forest, coast — each with preparation notes and a booking request.</span></a></li>
+        <li class="stop reveal"><a href="#shop"><span class="stop__pin mono">B</span><b>Gear up</b><span>A sample catalogue of shelters, packs, sleep systems and camp kitchen — add to a bag and request an order.</span></a></li>
+        <li class="stop reveal"><a href="#guides"><span class="stop__pin mono">C</span><b>Find a guide</b><span>Illustrative guide profiles by terrain and trip style — send a guide request with your dates.</span></a></li>
+        <li class="stop reveal"><a href="#plan"><span class="stop__pin stop__pin--ember mono">✦</span><b>Plan the expedition</b><span>Choose an adventure, a destination, dates, a guide and the gear list — then send it as one enquiry.</span></a></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GEAR SHOP ============ -->
+<section class="shop" id="shop" aria-labelledby="shop-title">
+  <div class="wrap">
+    <header class="sechead reveal">
+      <p class="kicker mono"><b class="blaze"></b>§ 01 — Gear Shop · The Supply Tent</p>
+      <h2 class="sechead__title" id="shop-title">Outfit the Journey</h2>
+      <p class="sechead__dek serif">Shelter, sleep, light and a hot drink at the end of the day. A sample catalogue of outdoor essentials, built to explore.</p>
+      <p class="notice mono"><span>Concept catalogue</span> Product names, prices and notes are illustrative sample data. Photos are stock images, not the actual products. Nothing here is stocked inventory.</p>
+    </header>
+
+    <div class="shop__layout">
+      <aside class="shop__rail" aria-label="Gear filters">
+        <p class="rail__h mono">Categories</p>
+        <ul class="cats" id="cats" role="list"></ul>
+        <div class="rail__price">
+          <label class="rail__h mono" for="price">Sample price, up to</label>
+          <output id="priceOut" class="price-out" for="price">—</output>
+          <input type="range" id="price" min="0" max="70000" step="500" value="70000">
+          <div class="range-ends mono"><span>LKR 0</span><span id="priceMax">—</span></div>
+        </div>
+      </aside>
+
+      <div class="shop__main">
+        <div class="toolbar">
+          <label class="field field--search">
+            <span class="sr-only">Search the gear shop</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+            <input type="search" id="shopSearch" placeholder="Search tents, lanterns, packs…" autocomplete="off">
+          </label>
+          <label class="field field--select">
+            <span class="sr-only">Sort products</span>
+            <select id="shopSort">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: low to high</option>
+              <option value="price-desc">Price: high to low</option>
+              <option value="name">Name: A–Z</option>
+            </select>
+          </label>
+        </div>
+        <div class="cats-mobile" id="catsMobile" role="group" aria-label="Product categories"></div>
+        <p class="results mono" id="shopCount" aria-live="polite"></p>
+        <ul class="pgrid" id="pgrid" role="list"></ul>
+        <div class="empty" id="shopEmpty" hidden>
+          <p class="empty__t">No gear matches that search.</p>
+          <p>Try another word, a different category or a higher price limit.</p>
+          <button class="btn btn--line" type="button" id="shopReset">Clear shop filters</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CAMPSITES ============ -->
+<section class="atlas" id="campsites" aria-labelledby="atlas-title">
+  <div class="wrap">
+    <header class="sechead sechead--light reveal">
+      <p class="kicker mono"><b class="blaze"></b>§ 02 — Campsites · The Field Atlas</p>
+      <h2 class="sechead__title" id="atlas-title">Find the Place</h2>
+      <p class="sechead__dek serif">Ridgelines and tarns, pine hollows and salt-wind beaches. Eight sample destinations to explore — each one a starting point, not a promise.</p>
+      <p class="notice notice--dark mono"><span>Concept examples</span> These campsites, names and regions are fictional. No operator, permit, facility, price or availability is implied — every booking is a request.</p>
+    </header>
+
+    <div class="afilters" role="search" aria-label="Filter campsites">
+      <label class="field field--search field--dark">
+        <span class="sr-only">Search campsites</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <input type="search" id="destSearch" placeholder="Search by name or activity…" autocomplete="off">
+      </label>
+      <label class="field field--select field--dark"><span class="sr-only">Region</span><select id="fRegion" data-dfilter="region"><option value="">All regions</option></select></label>
+      <label class="field field--select field--dark"><span class="sr-only">Environment</span><select id="fEnv" data-dfilter="env"><option value="">All environments</option></select></label>
+      <label class="field field--select field--dark"><span class="sr-only">Adventure type</span><select id="fAdv" data-dfilter="adv"><option value="">All adventure types</option></select></label>
+      <label class="field field--select field--dark"><span class="sr-only">Difficulty</span><select id="fDiff" data-dfilter="diff"><option value="">Any difficulty</option></select></label>
+    </div>
+    <div class="chips-active" id="destActive" aria-live="polite"></div>
+
+    <div class="atlas__layout">
+      <div class="atlas__mapwrap">
+        <figure class="amap" aria-labelledby="amap-cap">
+          <svg viewBox="0 0 420 540" id="amap" role="group" aria-label="Conceptual map overview of the eight sample destinations">
+            <defs>
+              <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="rgba(241,235,221,.07)" stroke-width="1"/></pattern>
+            </defs>
+            <rect width="420" height="540" fill="url(#grid)"/>
+            <path class="amap__land" d="M210 28 C 270 30 318 70 330 120 C 344 176 384 196 388 256 C 392 318 360 352 352 404 C 344 462 300 512 236 516 C 176 520 120 490 92 440 C 64 392 44 350 40 292 C 36 232 62 190 86 146 C 114 92 150 26 210 28 Z"/>
+            <g class="amap__contours" fill="none">
+              <path d="M200 120 C 250 112 286 150 282 196 C 278 240 238 262 196 254 C 152 246 128 214 136 172 C 142 140 168 124 200 120 Z"/>
+              <path d="M202 146 C 238 142 260 168 256 198 C 252 228 226 240 198 234 C 168 228 154 206 160 180 C 164 160 180 148 202 146 Z"/>
+              <path d="M204 170 C 224 168 236 182 234 198 C 232 214 218 220 202 216 C 186 212 180 200 184 188 C 188 176 194 172 204 170 Z"/>
+              <path d="M120 330 C 160 310 214 318 232 350 C 250 384 220 420 178 424 C 134 428 98 404 96 372 C 94 352 104 338 120 330 Z"/>
+              <path d="M140 346 C 170 334 204 340 214 362 C 224 386 202 406 174 406 C 146 406 124 392 124 372 C 124 360 130 352 140 346 Z"/>
+              <path d="M290 270 C 320 262 346 282 344 310 C 342 340 316 352 294 346 C 270 340 260 320 266 300 C 270 284 278 274 290 270 Z"/>
+            </g>
+            <path class="amap__river" d="M196 254 C 190 300 236 318 222 352 C 208 386 250 420 268 470 C 276 490 280 504 284 514"/>
+            <path class="amap__lake" d="M276 214 C 296 206 318 218 316 236 C 314 254 292 260 278 252 C 264 244 262 222 276 214 Z"/>
+            <path class="amap__trail" d="M110 180 C 150 200 170 240 160 290 S 200 360 250 330 S 320 300 330 360"/>
+            <g class="amap__rose" transform="translate(360 64)">
+              <circle r="22" fill="none"/>
+              <path d="M0 -30 L5 0 L0 30 L-5 0 Z"/>
+              <text y="-34" text-anchor="middle">N</text>
+            </g>
+            <g id="amapPins"></g>
+          </svg>
+          <figcaption id="amap-cap" class="mono">Conceptual overview · fictional places · not to scale · not for navigation</figcaption>
+        </figure>
+      </div>
+      <div class="atlas__list">
+        <p class="results results--dark mono" id="destCount" aria-live="polite"></p>
+        <ol class="dlist" id="dlist" role="list"></ol>
+        <div class="empty empty--dark" id="destEmpty" hidden>
+          <p class="empty__t">No campsites match those filters.</p>
+          <p id="destEmptyHint">Try removing a filter.</p>
+          <button class="btn btn--line-light" type="button" data-clear-dest>Clear all filters</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CAMPSITE BOOKING REQUEST ============ -->
+<section class="req req--camp" id="book" aria-labelledby="book-title">
+  <div class="wrap">
+    <header class="sechead reveal">
+      <p class="kicker mono"><b class="blaze"></b>§ 02.1 — Campsite Booking Request</p>
+      <h2 class="sechead__title" id="book-title">Request Your Pitch</h2>
+      <p class="sechead__dek serif">Choose a campsite and your preferred dates. We'll put the request together — the campsite team confirms what's actually possible.</p>
+    </header>
+    <form class="reqform" id="campForm" novalidate>
+      <div class="reqform__main">
+        <fieldset class="fset">
+          <legend class="fset__lg mono"><span>1</span>Where</legend>
+          <label class="fld"><span class="fld__l">Campsite <em>*</em></span>
+            <select name="campsite" id="campSite" required><option value="">Choose a campsite…</option></select>
+            <span class="fld__err" data-err="campsite"></span>
+          </label>
+        </fieldset>
+        <fieldset class="fset">
+          <legend class="fset__lg mono"><span>2</span>When</legend>
+          <div class="cal" id="campCal" data-kind="range" data-start-label="Arrival" data-end-label="Departure"></div>
+          <span class="fld__err" data-err="dates"></span>
+        </fieldset>
+        <fieldset class="fset fset--row">
+          <legend class="fset__lg mono"><span>3</span>Who</legend>
+          <div class="fld"><span class="fld__l" id="lbl-guests">Guests</span>
+            <div class="stepper" data-stepper data-min="1" data-max="20" aria-labelledby="lbl-guests"><button type="button" data-step="-1" aria-label="Fewer guests">−</button><input type="number" name="guests" value="2" min="1" max="20" inputmode="numeric" aria-labelledby="lbl-guests"><button type="button" data-step="1" aria-label="More guests">+</button></div>
+          </div>
+          <div class="fld"><span class="fld__l" id="lbl-tents">Tents / camping units</span>
+            <div class="stepper" data-stepper data-min="1" data-max="10"><button type="button" data-step="-1" aria-label="Fewer tents">−</button><input type="number" name="tents" value="1" min="1" max="10" inputmode="numeric" aria-labelledby="lbl-tents"><button type="button" data-step="1" aria-label="More tents">+</button></div>
+          </div>
+          <p class="fset__note">Guest and tent counts are your request — no capacity is guaranteed.</p>
+        </fieldset>
+        <fieldset class="fset">
+          <legend class="fset__lg mono"><span>4</span>Your details</legend>
+          <div class="grid2">
+            <label class="fld"><span class="fld__l">Full name <em>*</em></span><input name="name" autocomplete="name" required><span class="fld__err" data-err="name"></span></label>
+            <label class="fld"><span class="fld__l">Email <em>*</em></span><input name="email" type="email" autocomplete="email" required><span class="fld__err" data-err="email"></span></label>
+            <label class="fld"><span class="fld__l">Phone / WhatsApp <em>*</em></span><input name="phone" type="tel" autocomplete="tel" required><span class="fld__err" data-err="phone"></span></label>
+            <label class="fld fld--wide"><span class="fld__l">Notes <small>(optional)</small></span><textarea name="notes" rows="3" placeholder="Arrival time, vehicle access questions, anything the team should know…"></textarea></label>
+          </div>
+        </fieldset>
+      </div>
+      <aside class="reqform__side">
+        <div class="ticket" aria-live="polite">
+          <p class="ticket__h mono">Request sheet</p>
+          <dl class="ticket__dl" id="campTicket"></dl>
+          <button class="btn btn--ember btn--block" type="submit">Prepare booking request</button>
+          <div class="handoff" id="campHandoff" hidden></div>
+          <p class="ticket__note">This is a booking request, not a reservation. No date is held or confirmed on this site.</p>
+        </div>
+      </aside>
+    </form>
+  </div>
+</section>
+
+<!-- ============ GUIDES ============ -->
+<section class="guides" id="guides" aria-labelledby="guides-title">
+  <div class="guides__band">
+    <img src="assets/img/guides-bg-1600.webp" srcset="assets/img/guides-bg-800.webp 800w, assets/img/guides-bg-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="" loading="lazy">
+    <div class="wrap">
+      <header class="sechead sechead--light sechead--band reveal">
+        <p class="kicker mono"><b class="blaze"></b>§ 03 — Find a Guide · Trail Hands</p>
+        <h2 class="sechead__title" id="guides-title">Meet the People<br>Who Know the Way</h2>
+        <p class="sechead__dek serif">The right guide turns a walk into a journey. Browse by terrain, trip style and pace, then send a request with your dates.</p>
+      </header>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="notice mono"><span>Illustrative profiles</span> These guides are fictional concept profiles shown with stock photographs of models. No licence, qualification, certification, membership or years of experience is claimed.</p>
+
+    <div class="gfilters" role="search" aria-label="Filter guides">
+      <label class="field field--select"><span class="sr-only">Guiding category</span><select data-gfilter="cat"><option value="">All guiding categories</option></select></label>
+      <label class="field field--select"><span class="sr-only">Region</span><select data-gfilter="region"><option value="">All regions</option></select></label>
+      <label class="field field--select"><span class="sr-only">Trip type</span><select data-gfilter="trip"><option value="">All trip types</option></select></label>
+      <label class="field field--select"><span class="sr-only">Group or private</span><select data-gfilter="format"><option value="">Group or private</option></select></label>
+      <label class="field field--select"><span class="sr-only">Experience level</span><select data-gfilter="level"><option value="">Any experience level</option></select></label>
+      <button class="btn btn--line btn--sm" type="button" data-clear-guides>Clear</button>
+    </div>
+    <p class="results mono" id="guideCount" aria-live="polite"></p>
+    <ul class="ggrid" id="ggrid" role="list"></ul>
+    <div class="empty" id="guideEmpty" hidden>
+      <p class="empty__t">No guide profiles match those filters.</p>
+      <p>Try a broader trip type or region — or request a guide with “No preference”.</p>
+      <button class="btn btn--line" type="button" data-clear-guides>Clear guide filters</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GUIDE REQUEST ============ -->
+<section class="req req--guide" id="guide-request" aria-labelledby="greq-title">
+  <div class="wrap">
+    <header class="sechead reveal">
+      <p class="kicker mono"><b class="blaze"></b>§ 03.1 — Hire a Guide Request</p>
+      <h2 class="sechead__title" id="greq-title">Request a Guide</h2>
+      <p class="sechead__dek serif">Tell us the kind of trip, where and when. This is a guide request — the guide or adventure team will need to confirm the details.</p>
+    </header>
+    <form class="reqform" id="guideForm" novalidate>
+      <div class="reqform__main">
+        <fieldset class="fset">
+          <legend class="fset__lg mono"><span>1</span>The trip</legend>
+          <div class="grid2">
+            <label class="fld"><span class="fld__l">Guide</span><select name="guide" id="greqGuide"><option value="">No preference</option></select></label>
+            <label class="fld"><span class="fld__l">Trip type <em>*</em></span><select name="trip" id="greqTrip" required><option value="">Choose a trip type…</option></select><span class="fld__err" data-err="trip"></span></label>
+            <label class="fld"><span class="fld__l">Preferred destination</span><select name="destination" id="greqDest"><option value="">Not sure yet</option></select></label>
+            <label class="fld"><span class="fld__l">Experience level preference</span><select name="level" id="greqLevel"><option value="">Any</option></select></label>
+            <label class="fld"><span class="fld__l">Preferred language</span><select name="language" id="greqLang"><option value="">No preference</option></select></label>
+            <div class="fld"><span class="fld__l" id="lbl-part">Participants</span>
+              <div class="stepper" data-stepper data-min="1" data-max="16"><button type="button" data-step="-1" aria-label="Fewer participants">−</button><input type="number" name="participants" value="2" min="1" max="16" inputmode="numeric" aria-labelledby="lbl-part"><button type="button" data-step="1" aria-label="More participants">+</button></div>
+            </div>
+          </div>
+        </fieldset>
+        <fieldset class="fset">
+          <legend class="fset__lg mono"><span>2</span>Dates</legend>
+          <div class="cal" id="guideCal" data-kind="range" data-optional-end="1" data-start-label="Start" data-end-label="End"></div>
+          <span class="fld__err" data-err="dates"></span>
+        </fieldset>
+        <fieldset class="fset">
+          <legend class="fset__lg mono"><span>3</span>Your details</legend>
+          <div class="grid2">
+            <label class="fld"><span class="fld__l">Full name <em>*</em></span><input name="name" autocomplete="name" required><span class="fld__err" data-err="name"></span></label>
+            <label class="fld"><span class="fld__l">Email <em>*</em></span><input name="email" type="email" autocomplete="email" required><span class="fld__err" data-err="email"></span></label>
+            <label class="fld"><span class="fld__l">Phone / WhatsApp <em>*</em></span><input name="phone" type="tel" autocomplete="tel" required><span class="fld__err" data-err="phone"></span></label>
+            <label class="fld fld--wide"><span class="fld__l">Trip notes <small>(optional)</small></span><textarea name="notes" rows="3" placeholder="Pace, fitness, what you'd love to see, anything to plan around…"></textarea></label>
+          </div>
+        </fieldset>
+      </div>
+      <aside class="reqform__side">
+        <div class="ticket" aria-live="polite">
+          <p class="ticket__h mono">Guide request</p>
+          <dl class="ticket__dl" id="guideTicket"></dl>
+          <button class="btn btn--ember btn--block" type="submit">Prepare guide request</button>
+          <div class="handoff" id="guideHandoff" hidden></div>
+          <p class="ticket__note">This is a guide request. No guide is reserved and no availability is shown or confirmed here.</p>
+        </div>
+      </aside>
+    </form>
+  </div>
+</section>
+
+<!-- ============ PLAN YOUR EXPEDITION ============ -->
+<section class="plan" id="plan" aria-labelledby="plan-title">
+  <div class="plan__bg"><img src="assets/img/planner-1600.webp" srcset="assets/img/planner-800.webp 800w, assets/img/planner-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="" loading="lazy"></div>
+  <div class="wrap">
+    <header class="sechead sechead--light reveal">
+      <p class="kicker mono"><b class="blaze"></b>§ 04 — Plan Your Expedition</p>
+      <h2 class="sechead__title" id="plan-title">One Plan.<br>Every Piece.</h2>
+      <p class="sechead__dek serif">Pick the adventure, the place, the dates, a guide and the kit — then send it as one trip enquiry. Nothing is reserved automatically; each part is confirmed separately.</p>
+    </header>
+
+    <div class="planner" id="planner">
+      <ol class="psteps" id="psteps" aria-label="Planner steps"></ol>
+      <div class="planner__body">
+        <div class="ppanel" id="ppanel" tabindex="-1" aria-live="polite"></div>
+        <aside class="psheet" aria-label="Your expedition sheet">
+          <p class="psheet__h mono">Expedition sheet</p>
+          <dl id="psheet"></dl>
+          <p class="psheet__note">A front-end plan. Campsite, guide and gear are each confirmed separately by the team.</p>
+        </aside>
+      </div>
+      <div class="planner__nav">
+        <button class="btn btn--line-light" type="button" id="pBack">← Back</button>
+        <p class="planner__pos mono" id="pPos"></p>
+        <button class="btn btn--ember" type="button" id="pNext">Next →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FIELD JOURNAL ============ -->
+<section class="journal" id="journal" aria-labelledby="journal-title">
+  <div class="wrap">
+    <header class="sechead reveal">
+      <p class="kicker mono"><b class="blaze"></b>§ 05 — Field Journal</p>
+      <h2 class="sechead__title" id="journal-title">Notes From the Trail</h2>
+      <p class="sechead__dek serif">Practical, general reading for planning and packing. Not professional safety advice — always check local conditions and rules.</p>
+    </header>
+    <ul class="jgrid" id="jgrid" role="list"></ul>
+  </div>
+</section>
+
+<!-- ============ ABOUT / ETHOS ============ -->
+<section class="about" id="about" aria-labelledby="about-title">
+  <div class="wrap about__grid">
+    <div class="about__img reveal">
+      <img src="assets/img/ethos-1600.webp" srcset="assets/img/ethos-800.webp 800w, assets/img/ethos-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 45vw" width="1600" height="1067" alt="A campfire burning in a ring of stones at night" loading="lazy">
+      <p class="about__stamp mono" aria-hidden="true">Leave it<br>as you<br>found it</p>
+    </div>
+    <div class="about__copy">
+      <p class="kicker mono reveal"><b class="blaze"></b>§ 06 — About WILDROAM</p>
+      <h2 class="sechead__title reveal" id="about-title">Made for Getting Out There</h2>
+      <p class="about__lede serif reveal">WILDROAM is a concept for an outdoor company that treats the whole journey as one thing — the place, the kit and the people.</p>
+      <ul class="pillars reveal" role="list">
+        <li><b>Discover</b> outdoor experiences worth the early start.</li>
+        <li><b>Explore</b> essential equipment without the jargon.</li>
+        <li><b>Connect</b> with local guiding options for the terrain.</li>
+        <li><b>Prepare</b> thoughtfully, before the trailhead.</li>
+        <li><b>Respect</b> the places that make it all possible.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="code reveal">
+      <h3 class="code__h">The Trail Code</h3>
+      <p class="code__dek">A responsible outdoor travel statement — general principles, not a substitute for local rules.</p>
+      <ol class="code__list" role="list">
+        <li><span class="mono">01</span><b>Respect local rules and land access.</b> Camp only where it's permitted and follow any access conditions.</li>
+        <li><span class="mono">02</span><b>Follow campsite instructions.</b> The people who manage a site know it best.</li>
+        <li><span class="mono">03</span><b>Prepare for changing weather.</b> Check forecasts, pack layers and have a turn-back plan.</li>
+        <li><span class="mono">04</span><b>Pack out your waste.</b> Everything you carry in leaves with you.</li>
+        <li><span class="mono">05</span><b>Respect wildlife.</b> Watch from a distance and never feed animals.</li>
+        <li><span class="mono">06</span><b>Protect natural environments.</b> Stay on durable ground and leave plants and rocks as you found them.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq__grid">
+    <header class="sechead reveal">
+      <p class="kicker mono"><b class="blaze"></b>§ 07 — Questions</p>
+      <h2 class="sechead__title" id="faq-title">Before You Go</h2>
+      <div class="faqtabs" role="tablist" aria-label="FAQ topics">
+        <button role="tab" id="ft-shop" aria-controls="fp-shop" aria-selected="true" type="button">Gear Shop</button>
+        <button role="tab" id="ft-camp" aria-controls="fp-camp" aria-selected="false" tabindex="-1" type="button">Campsites</button>
+        <button role="tab" id="ft-guide" aria-controls="fp-guide" aria-selected="false" tabindex="-1" type="button">Guides</button>
+      </div>
+    </header>
+    <div class="faq__panels">
+      <div class="faqpanel" id="fp-shop" role="tabpanel" aria-labelledby="ft-shop">
+        <details><summary>How do I choose camping equipment?</summary><p>Start with the trip: where you're going, the likely weather, how far you'll carry your kit and how many nights you'll be out. Shelter, sleep and light come first, then cooking and comfort. The Field Journal has general packing notes, and the trip planner suggests gear categories for each adventure type. For anything safety-critical, follow the manufacturer's guidance for the specific product.</p></details>
+        <details><summary>Can I add multiple products to my cart?</summary><p>Yes. Add as many items as you like from the shop, a product view or the trip planner. Your gear bag shows the item count, lets you change quantities or remove items, and works out a subtotal from the sample prices. It's saved in this browser, so it's still there if you reload the page.</p></details>
+        <details><summary>How do I submit an order enquiry?</summary><p>Open your gear bag and choose “Request this order”. Add your name, email, phone and delivery location, then prepare the request. You can send the summary by WhatsApp or email, or copy it. Nothing is charged on this site — the shop would need to confirm availability, delivery and the final details with you.</p></details>
+        <details><summary>Are product specifications real?</summary><p>No. WILDROAM is a portfolio concept, so product names, prices and notes are illustrative sample data, and the photos are stock images rather than the actual products. No ratings, certifications or technical specifications are claimed.</p></details>
+      </div>
+      <div class="faqpanel" id="fp-camp" role="tabpanel" aria-labelledby="ft-camp" hidden>
+        <details><summary>How do I request a campsite booking?</summary><p>Choose a campsite in the Field Atlas (or in the booking form), pick your preferred arrival and departure dates on the calendar, set guests and tents, and add your details. Prepare the request, then send it by WhatsApp or email, or copy the summary.</p></details>
+        <details><summary>Can I select preferred arrival and departure dates?</summary><p>Yes. Pick an arrival date, then a departure date after it — the calendar shows the range and the number of nights. Past dates can't be selected. These are preferred dates for your request, not live availability.</p></details>
+        <details><summary>Is my booking confirmed immediately?</summary><p>No. Nothing is reserved or confirmed on this site. Your request is a starting point: the campsite team would need to confirm availability, access and any conditions before anything is booked.</p></details>
+        <details><summary>What should I bring?</summary><p>Each campsite's detail view lists general things to bring and preparation notes, with links to the matching gear categories. As a baseline: shelter, a warm sleep system, a light source, water, layers for changing weather and a way to pack out your waste. Check local rules and conditions before you go.</p></details>
+      </div>
+      <div class="faqpanel" id="fp-guide" role="tabpanel" aria-labelledby="ft-guide" hidden>
+        <details><summary>How do I request a guide?</summary><p>Use the guide request form: choose a guide (or no preference), a trip type, your preferred destination and dates, the number of participants and your details. Prepare the request, then send it by WhatsApp or email, or copy it.</p></details>
+        <details><summary>Can I request a private guide?</summary><p>Yes — mention it in your trip notes, or filter the profiles to those shown as open to private trips. Whether a private trip is possible would be confirmed by the guide or adventure team.</p></details>
+        <details><summary>Can I choose a preferred guide?</summary><p>Yes. Open a profile and choose “Request this guide”, or pick one in the form. Please remember the profiles here are fictional concept profiles, shown to illustrate how the service would work.</p></details>
+        <details><summary>Is guide availability confirmed immediately?</summary><p>No. The site doesn't show or hold guide availability. Your request would need to be confirmed by the guide or adventure team.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final" aria-labelledby="final-title">
+  <img class="final__img" src="assets/img/cta-1600.webp" srcset="assets/img/cta-800.webp 800w, assets/img/cta-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="An orange tent glowing under a deep blue evening sky, ringed by dark pine silhouettes" loading="lazy">
+  <div class="wrap final__in">
+    <p class="kicker mono kicker--light"><b class="blaze"></b>End of sheet · Begin the trip</p>
+    <h2 class="final__title" id="final-title">Your Next Story<br><span class="serif">Starts Out There.</span></h2>
+    <p class="final__lede">Find the place. Bring the right gear. Meet the people who know the way.</p>
+    <div class="final__ctas">
+      <a class="btn btn--ember" href="#campsites">Explore Destinations</a>
+      <a class="btn btn--ghost-light" href="#shop">Gear Up</a>
+      <a class="btn btn--ghost-light" href="#guides">Find a Guide</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ftr">
+  <div class="wrap ftr__grid">
+    <div class="ftr__brand">
+      <a class="brand brand--lg" href="#top"><svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 33 L20 7 L35 33 Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><path d="M15.5 33 L20 25 L24.5 33 Z" fill="var(--ember)"/><circle cx="20" cy="7" r="2.2" fill="var(--ember)"/></svg><span class="brand__word">WILDROAM</span></a>
+      <p class="serif ftr__line">Find Your Wild.</p>
+      <p class="ftr__small">The Outdoor Supply &amp; Adventure Co. — a fictional portfolio concept designed and built by Compass Digital.</p>
+    </div>
+    <nav class="ftr__col" aria-label="Shop categories"><p class="ftr__h mono">Gear Shop</p><ul id="ftrCats" role="list"></ul></nav>
+    <nav class="ftr__col" aria-label="Destinations"><p class="ftr__h mono">Campsites</p><ul id="ftrDests" role="list"></ul></nav>
+    <nav class="ftr__col" aria-label="Guides and journal"><p class="ftr__h mono">Explore</p>
+      <ul role="list">
+        <li><a href="#guides">Find a Guide</a></li>
+        <li><a href="#guide-request">Request a Guide</a></li>
+        <li><a href="#plan">Plan Your Trip</a></li>
+        <li><a href="#journal">Field Journal</a></li>
+        <li><a href="#about">The Trail Code</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="ftr__col"><p class="ftr__h mono">Contact</p>
+      <ul class="ftr__contact" id="ftrContact" role="list"></ul>
+    </div>
+  </div>
+  <div class="wrap ftr__base">
+    <p class="mono">© <span id="yr"></span> WILDROAM concept · Imagery: Unsplash (see CREDITS.md)</p>
+    <p class="mono"><a href="#" data-legal="privacy">Privacy</a> · <a href="#" data-legal="terms">Terms</a> · Placeholders for a concept site</p>
+  </div>
+</footer>
+
+<!-- ============ DIALOGS ============ -->
+<dialog class="dlg dlg--product" id="dlgProduct" aria-labelledby="dpTitle"></dialog>
+<dialog class="dlg dlg--dest" id="dlgDest" aria-labelledby="ddTitle"></dialog>
+<dialog class="dlg dlg--guide" id="dlgGuide" aria-labelledby="dgTitle"></dialog>
+<dialog class="dlg dlg--article" id="dlgArticle" aria-labelledby="daTitle"></dialog>
+<dialog class="dlg dlg--legal" id="dlgLegal" aria-labelledby="dlTitle"></dialog>
+
+<dialog class="drawer" id="dlgCart" aria-labelledby="cartTitle">
+  <div class="drawer__in">
+    <header class="drawer__hd">
+      <h2 id="cartTitle">Gear Bag <span class="mono" data-cart-count-text></span></h2>
+      <button class="iconbtn iconbtn--plain" type="button" data-close aria-label="Close gear bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </header>
+    <div class="drawer__body" id="cartBody"></div>
+    <footer class="drawer__ft" id="cartFoot"></footer>
+  </div>
+</dialog>
+
+<dialog class="dlg dlg--checkout" id="dlgCheckout" aria-labelledby="coTitle">
+  <div class="dlg__in">
+    <button class="dlg__x iconbtn iconbtn--plain" type="button" data-close aria-label="Close order request"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <p class="kicker mono"><b class="blaze"></b>Gear order request</p>
+    <h2 class="dlg__title" id="coTitle">Request This Order</h2>
+    <p class="dlg__sub">No payment is taken here. The shop will need to confirm product availability and order details.</p>
+    <div class="co">
+      <form class="co__form" id="coForm" novalidate>
+        <label class="fld"><span class="fld__l">Full name <em>*</em></span><input name="name" autocomplete="name" required><span class="fld__err" data-err="name"></span></label>
+        <label class="fld"><span class="fld__l">Email <em>*</em></span><input name="email" type="email" autocomplete="email" required><span class="fld__err" data-err="email"></span></label>
+        <label class="fld"><span class="fld__l">Phone / WhatsApp <em>*</em></span><input name="phone" type="tel" autocomplete="tel" required><span class="fld__err" data-err="phone"></span></label>
+        <label class="fld"><span class="fld__l">Delivery location <em>*</em></span><input name="location" autocomplete="address-level2" placeholder="Town / city" required><span class="fld__err" data-err="location"></span></label>
+        <label class="fld"><span class="fld__l">Order notes <small>(optional)</small></span><textarea name="notes" rows="3" placeholder="Sizes, questions, delivery timing…"></textarea></label>
+        <button class="btn btn--ember btn--block" type="submit">Prepare order request</button>
+      </form>
+      <div class="co__sum">
+        <p class="ticket__h mono">Order summary</p>
+        <ul class="co__items" id="coItems" role="list"></ul>
+        <p class="co__total"><span>Sample subtotal</span><b id="coTotal">—</b></p>
+        <p class="co__fine">Sample prices only — not a quote. Delivery and final pricing would be confirmed by the shop.</p>
+        <div class="handoff" id="coHandoff" hidden></div>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="dlg dlg--search" id="dlgSearch" aria-label="Search">
+  <div class="srch">
+    <label class="srch__bar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <span class="sr-only">Search WILDROAM</span>
+      <input type="search" id="srchInput" placeholder="Search gear, campsites, guides, articles…" autocomplete="off">
+      <button class="iconbtn iconbtn--plain" type="button" data-close aria-label="Close search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </label>
+    <div class="srch__res" id="srchRes" aria-live="polite"></div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js?v=8" defer></script>
+</body>
+</html>
